@@ -6,6 +6,9 @@
 ** Fixes
 ** Breaking
 ** Maintenance
+1. Bump rustc-hash from 2.1.3 to 2.1.4
+2. Bump signal-hook-registry from 1.4.8 to 1.4.9
+3. Bump sync_wrapper from 1.0.2 to 1.0.3
 ** Security
 * v0.55.0
 ** Maintenance
