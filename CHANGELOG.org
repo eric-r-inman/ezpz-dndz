@@ -6,6 +6,9 @@
 ** Fixes
 ** Breaking
 ** Maintenance
+** Security
+* v0.57.0
+** Maintenance
 1. Bump block-buffer from 0.12.1 to 0.12.2
 2. Bump combine from 4.6.9 to 4.6.10
 3. Bump ctutils from 0.4.8 to 0.4.9
