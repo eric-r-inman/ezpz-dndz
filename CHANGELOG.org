@@ -6,6 +6,15 @@
 ** Fixes
 ** Breaking
 ** Maintenance
+1. Bump hybrid-array from 0.4.15 to 0.4.16
+2. Bump hyper-util from 0.1.21 to 0.1.22
+3. Bump jiff from 1.1.0 to 1.1.1
+4. Bump jiff-core from 1.1.0 to 1.1.1
+5. Bump jiff-static from 1.1.0 to 1.1.1
+6. Bump rand from 0.10.4 to 0.10.5
+7. Bump serde from 1.0.229 to 1.0.230
+8. Bump serde_core from 1.0.229 to 1.0.230
+9. Bump serde_derive from 1.0.229 to 1.0.230
 ** Security
 * v0.57.0
 ** Maintenance
