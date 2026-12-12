@@ -6,6 +6,9 @@
 ** Fixes
 ** Breaking
 ** Maintenance
+** Security
+* v0.59.0
+** Maintenance
 1. Bump cc from 1.13.0 to 1.14.0
 2. Bump chrono from 0.4.45 to 0.4.46
 3. Bump cookie from 0.18.3 to 0.18.4
