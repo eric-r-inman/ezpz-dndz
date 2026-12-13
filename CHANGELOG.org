@@ -6,6 +6,7 @@
 ** Fixes
 ** Breaking
 ** Maintenance
+1. Bump indexmap from 2.14.2 to 2.15.0
 ** Security
 * v0.59.0
 ** Maintenance
