@@ -6,6 +6,11 @@
 ** Fixes
 ** Breaking
 ** Maintenance
+1. Bump block-buffer from 0.12.2 to 0.12.3
+2. Bump cc from 1.14.0 to 1.15.0
+3. Bump rust-template-foundation from 0.149.0 to 0.152.0
+4. Bump rust-template-foundation-derive from 0.149.0 to 0.152.0
+5. Bump smallvec from 1.16.6 to 1.16.7
 ** Security
 * v0.61.0
 ** Maintenance
