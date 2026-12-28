@@ -42,7 +42,7 @@ reqwest = { workspace = true, features = ["blocking", "json"] }
 tokio = { workspace = true }
 # Hidden password prompt for the `users reset-password` subcommand
 # so the new value never lands in shell history or `ps` output.
-rpassword = "7.4"
+rpassword = "8.0"
 
 [lints]
 workspace = true
