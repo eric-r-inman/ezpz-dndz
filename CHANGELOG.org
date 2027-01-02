@@ -6,7 +6,42 @@
 ** Fixes
 ** Breaking
 ** Maintenance
+1. Bump async-trait from 0.1.92 to 0.1.96
+2. Bump axum-extra from 0.12.6 to 0.12.7
+3. Bump bitflags from 2.13.2 to 2.13.4
+4. Bump block-buffer from 0.12.2 to 0.12.3
+5. Bump cc from 1.14.0 to 1.17.0
+6. Bump find-msvc-tools from 0.1.18 to 0.1.19
+7. Bump hyper-util from 0.1.22 to 0.1.23
+8. Bump jiff from 1.1.1 to 1.2.0
+9. Bump jiff-core from 1.1.1 to 1.1.2
+10. Bump jiff-static from 1.1.1 to 1.2.0
+11. Bump jiff-tzdb from 1.0.0 to 1.0.1
+12. Bump js-sys from 0.3.107 to 0.3.109
+13. Bump libc from 0.2.191 to 0.2.192
+14. Bump proc-macro2 from 1.0.107 to 1.0.113
+15. Bump reqwest from 0.13.5 to 0.13.6
+16. Bump rtoolbox from 0.0.6 to 0.0.8
+17. Bump rust-template-foundation from 0.149.0 to 0.169.0
+18. Bump rust-template-foundation-derive from 0.149.0 to 0.169.0
+19. Bump rustix from 1.1.6 to 1.1.7
+20. Bump ryu from 1.0.23 to 1.0.24
+21. Bump sd-notify from 0.5.0 to 0.5.1
+22. Bump serde_json from 1.0.157 to 1.0.158
+23. Bump smallvec from 1.16.6 to 1.16.8
+24. Bump syn from 3.0.10 to 3.0.15
+25. Bump thiserror from 2.0.21 to 2.0.32
+26. Bump thiserror-impl from 2.0.21 to 2.0.32
+27. Bump tokio from 1.54.2 to 1.55.1
+28. Bump uuid from 1.29.3 to 1.30.1
+29. Bump wasm-bindgen from 0.2.130 to 0.2.132
+30. Bump wasm-bindgen-futures from 0.4.80 to 0.4.82
+31. Bump wasm-bindgen-macro from 0.2.130 to 0.2.132
+32. Bump wasm-bindgen-macro-support from 0.2.130 to 0.2.132
+33. Bump wasm-bindgen-shared from 0.2.130 to 0.2.132
+34. Bump web-sys from 0.3.107 to 0.3.109
 ** Security
+1. Bump curve25519-dalek from 4.1.3 to 4.1.4 (RUSTSEC-2026-0620)
 * v0.61.0
 ** Maintenance
 1. Bump autocfg from 1.5.1 to 1.5.2
